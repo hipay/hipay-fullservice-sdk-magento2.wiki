@@ -10,4 +10,16 @@ This document describes the requirements, general workflow and installation proc
 
 ## Table of contents
 
-1. [Disclaimer](disclaimer.md)
+### User guide
+
+1. [[Disclaimer]]
+2. [[Prerequisites and recommendations]]
+3. [[Platform configuration]]
+4. [[Module installation]]
+5. [[Module configuration]]
+6. [[Payment configuration]]
+7. [[About notifications]]
+
+### Dev guide
+
+1. [[Local method]]
