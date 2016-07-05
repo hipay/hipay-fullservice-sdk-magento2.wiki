@@ -131,3 +131,6 @@ If the One-Click option is enabled, your system will create an "alias" for the c
 Customer can delete them from his account.  
 
 [[images/customer_ccards.png]]
+
+# Next step
+When you're done with installation/configuration part, you can begin to use the module.

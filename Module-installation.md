@@ -51,3 +51,6 @@ After composer installation, you must to run this command lines:
 
 If not errors displayed, the module is installed.  
 Go to your Admin area.
+
+# Next step
+When you're done with this part, go to the next section: [[Payment configuration]].

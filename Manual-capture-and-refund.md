@@ -25,4 +25,4 @@ NOTE: if you select custom items quantity, you can refund partially.
 You can also do the "refund" directly in your HiPay Fullservice back office. The order will be updated automatically in your Magento2 back office.  
 NOTE: It's work only for total capture (not partially)!
 
-[[images/refund_manual.png]]
+[[images/refund_manual_tpp.png]]
