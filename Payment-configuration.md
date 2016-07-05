@@ -133,4 +133,5 @@ Customer can delete them from his account.
 [[images/customer_ccards.png]]
 
 # Next step
-When you're done with installation/configuration part, you can begin to use the module.
+When you're done with installation/configuration part, you can begin to use the module.  
+Learn more: [[Manual capture and refund]], [[Split Payment]]
