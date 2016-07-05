@@ -14,5 +14,7 @@
 ##### Dev Guide
 
 - [[About notifications]]
-- [[Local method]]
 - [[Cron]]
+- [[Local method]]
+- [[Test suites]]
+- [[Misc]]
