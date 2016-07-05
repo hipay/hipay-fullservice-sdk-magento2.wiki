@@ -1,3 +1,5 @@
+[[images/header.jpg]]
+
 # HiPay Fullservice Module for Magento 2.0
 
 ## Preamble
@@ -18,8 +20,11 @@ This document describes the requirements, general workflow and installation proc
 4. [[Module installation]]
 5. [[Module configuration]]
 6. [[Payment configuration]]
-7. [[About notifications]]
+7. [[Manual capture and refund]]
+8. [[Split payment]]
+9. [[About notifications]]
 
 ### Dev guide
 
 1. [[Local method]]
+2. [[Cron]]
