@@ -5,7 +5,9 @@ Go in your admin area and in the menu select:
 Stores => Configuration => Sales[Payment Methods]
 ```
 
-Here you can see all HiPay Fullservice payment methods.
+Here, you can see all HiPay Fullservice payment methods.
+
+[[images/all_methods.png]]
 
 Before describe configuration fields for each methods, you need to know difference between *HOSTED* and *API* methods types.
 
@@ -49,6 +51,10 @@ All methods have basic configuration like native magento2 payment methods config
 |Debug|Enable/Disable debug mode (it logs queries).|
 |Environment|Stage or Prod. On Stage mode tests api endpoint and your tests credentials are used.|
 
+[[images/general_config_1.png]]
+
+[[images/general_config_2.png]]
+
 ## HOSTED type configuration
 
 Specific HOSTED configuration fields.
@@ -64,6 +70,8 @@ Specific HOSTED configuration fields.
 |iFrame Style|*Style* attribute's value of the iframe. If iframe mode is enabled.|
 |Wrapper iFrame Style|*Style* attribute's value of the iframe's wrapper. If iframe mode is enabled.|
 
+[[images/hosted_config.png]]
+
 ## API type configuration
 
 Specific API configuration fields.
@@ -71,6 +79,8 @@ Specific API configuration fields.
 |Field|Description|
 |-----|----|
 |Display card owner|Display field form for card owner full name|
+
+[[images/api_config.png]]
 
 
 # More configuration details
@@ -84,7 +94,11 @@ You can select between 5 options:
 3. **Force for configured 3ds rules**: 3-D Secure authentication mandatory if rule is valid.
 4. **Force for all transactions**: 3-D Secure authentication mandatory.
 
+[[images/3dsecure_options.png]]
+
 Rules configuration have the same process that magento2 price rules.
+
+[[images/3dsecure_rules.png]]
 
 ## "Sales" mode (direct capture)
 
@@ -109,3 +123,11 @@ To capture the transaction, see [[Manual capture and refund]]
 ## One-Click (only available for credit card payment methods)
 
 If the One-Click option is enabled, your system will create an "alias" for the credit card. Customers will thus be able to use a saved credit card for their second transaction and won't need to fill in all the payment data again.
+
+[[images/front_oneclick_selected.png]]
+
+[[images/front_oneclick_not_selected.png]]
+
+Customer can delete them from his account.  
+
+[[images/customer_ccards.png]]

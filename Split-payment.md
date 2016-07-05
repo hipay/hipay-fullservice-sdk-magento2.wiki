@@ -31,6 +31,8 @@ A payment profile define how the payment is split.
 
 Go to `Sales => [HiPay Fullservice]Payment Profiles`.
 
+[[images/payment_profiles_list.png]]
+
 Click on button *Create New Payment Profile*.
 
 Fill the form with:
@@ -47,6 +49,8 @@ Eg. If you want to divide the amount in 3 with 1 billing by month:
 
 and save it.
 
+[[images/new_payment_profile.png]]
+
 ### Split payment method configuration
 
 Once you have a payment profile at least, you can configure a split payment method.
@@ -59,6 +63,8 @@ Specific configuration:
 |-----|----|
 |Split Payment Profile|Select active split payments profiles. They will appear in front and customer can choose one of them.|
 
+[[images/split_payment_config.png]]
+
 ### Split payment view
 
 You can consult split payment list in `Sales => [HiPay Fullservice]Split Payment`
@@ -67,3 +73,7 @@ For each split, you can edit,delete or pay it immediately.
 In edition, you can change date to pay or the amount to pay.
 
 **Be careful, if you don't know what you do, don't do it.**
+
+[[images/split_payment_list.png]]
+
+[[images/split_payment_edit.png]]

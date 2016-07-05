@@ -8,7 +8,7 @@ The **HiPay Fullservice module for Magento 2.0** is a PHP module which allows yo
 
 ## Objective
 
-This document describes the requirements, general workflow and installation procedure for HiPay Fullservice module Magento2
+This document describes the requirements, general workflow and installation procedure for HiPay Fullservice module Magento2.
 
 ## Table of contents
 
@@ -22,12 +22,11 @@ This document describes the requirements, general workflow and installation proc
 6. [[Payment configuration]]
 7. [[Manual capture and refund]]
 8. [[Split payment]]
-9. [[About notifications]]
 
 ### Dev guide
 
-1. [[Local method]]
+1. [[About notifications]]
 2. [[Cron]]
-3. [[Logger]]
-4. [[Plugin]]
+3. [[Local method]]
 5. [[Test suites]]
+6. [[Misc]]

@@ -1,4 +1,5 @@
 ##### User Guide
+
 - [[Home]]
 - [[Disclaimer]]
 - [[Prerequisites and recommendations]]
@@ -8,8 +9,10 @@
 - [[Payment configuration]]
 - [[Manual capture and refund]]
 - [[Split payment]]
-- [[About notifications]]
+
 
 ##### Dev Guide
+
+- [[About notifications]]
 - [[Local method]]
 - [[Cron]]

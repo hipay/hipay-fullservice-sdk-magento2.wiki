@@ -11,76 +11,98 @@ For more informations, you can see the treatment in Model [Notify](src/Model/Not
 All HiPay Fullservice transactions statues are processed but not all them interact with Magento order statues.  
 This treatment occur only when notification is received..  
 
-When a status is processing we create a magento payment transaction.  
+When a status is processing, we create a magento payment transaction.  
 Else we just add a new order history record with notifications informations.  
 
-HiPay fullservice statues interaction:
+#### HiPay Fullservice statues behaviors:
 
-- *BLOCKED* (`110`) and *DENIED* (`111`)  
-    Transaction type **"Denied"** is created:
-    - Transaction is closed
-    - If invoice in status *pending* exists, it's canceled
-    - The order is cancelled too
+##### BLOCKED (110) and DENIED (111)
 
-
-- *AUTHORIZED AND PENDING* (`112`) and *PENDING PAYMENT* (`200`)  
-    Transaction type **"Authorization"** is created:
-    - Transaction is in *pending*
-    - Transaction isn't closed
-    - Order status change to `Pending Review`
-    - Invoice isn't created
+- Order Transaction type **"Denied"** is created
+- Order Transaction is closed
+- If invoice in status *pending* exists, it's canceled
+- The order status change to status selected in configuration for the current payment method.
 
 
-- *REFUSED* (`113`), *CANCELLED* (`115`), *AUTHORIZATION_REFUSED* (`163`), *CAPTURE_REFUSED* (`163`)  
-     Transaction is *not created*:  
-     - The order is `cancelled`
-     - If invoice exists, it's canceled too
+##### AUTHORIZED AND PENDING (112) and PENDING PAYMENT (200)  
+
+- Order Transaction type **"Authorization"** is created
+- Order Transaction is in *pending*
+- Order Transaction isn't closed
+- Order status change to `Pending Review`
+- Invoice isn't created
+
+##### AUTHORIZATION REQUESTED (142)
+- Order Transaction is not created
+- Order status change to `Authorization Requested`
+- Notification details are added to order history
 
 
-- *EXPIRED* (`114`)  
-  Transaction type **"Void"** is created if parent transaction authorization:  
-    - @TODO define the process
+##### REFUSED (113),AUTHORIZATION_REFUSED (163), CAPTURE_REFUSED (163)  
+
+- Order Transaction is *not created*:  
+- The order is set to status configured.
+- If invoice exists, it's canceled.
+
+##### CANCELLED (115)
+
+- Order Transaction is *not created*:  
+- The order is set to status configured.
+- If invoice exists, it's canceled.
+
+##### EXPIRED (114)
+
+- Order Transaction type **"Void"** is created if parent transaction exists and is authorization
+- The order is set to status `Processing` by magento2
 
 
-- *AUTHORIZED* (`116`)  
-  Transaction type **"Authorization"** is created:  
-  - Transaction is open
-  - Order status change to `Authorized`
-  - Invoice isn't created
+##### AUTHORIZED (116)  
+- Order Transaction type **"Authorization"** is created:
+- Order Transaction is open
+- Order status change to `Authorized`
+- Invoice isn't created
 
 
-- *CAPTURE REQUESTED* (`117`)  
-  Transaction is not created:  
-  - Order status change to `Capture requested`
-  - Notification details are added to order history
+##### CAPTURE REQUESTED (117)  
+
+If validation status is set to `Capture`:  
+- Order Transaction is not created
+- Order status change to `Capture requested`
+- Notification details are added to order history
+
+Else if validation status is set to `Capture requested`, see `Captured` Status behavior below.
 
 
-- *CAPTURED* (`118`) and **PARTIALLY CAPTURED** (`119`)  
-  Transaction type **"Capture"** is created:  
-  - Transaction still open
-  - Order status change to `Processing` or `Partially captured`
+##### CAPTURED (118) and PARTIALLY CAPTURED (119)  
+
+- Order Transaction type **"Capture"** is created
+- Order Transaction is closed
+- Order status change to `Processing` or `Partially captured`
+- Invoice complete/partial is created
+- if is split payment, it saved.
+
+
+##### REFUND REQUESTED (124)  
+
+- Order Transaction is not created  
+- Order status change to `Refund requested`
+- Notification details are added to order history
+
+
+##### REFUNDED (125) and PARTIALLY REFUNDED (126)  
+
+  - Order Transaction type **"Capture"** is created
+  - Order Transaction is closed
+  - Order status change to `Processing` or `Partially refunded`
   - Invoice complete/partial is created
 
+##### REFUND REFUSED (117)  
 
-- *REFUND_REQUESTED* (`124`)  
-  Transaction is not created:  
-  - Order status change to `Refund requested`
-  - Notification details are added to order history
+- Order Transaction is not created  
+- Order status change to `Refund refused`
+- Notification details are added to order history
 
-
-- *REFUNDED* (`125`) and **PARTIALLY REFUNDED** (`126`)  
-  Transaction type **"Capture"** is created:  
-  - Transaction still open
-  - Order status change to `Processing` or `Partially captured`
-  - Invoice complete/partial is created
-
-
-- *REFUND REFUSED* (`117`)  
-  Transaction is not created:  
-  - Order status change to `Refund refused`
-  - Notification details are added to order history
-
-
+#### Others statues
 - *CREATED* (`101`)
 - *CARD HOLDER ENROLLED* (`103`)
 - *CARD HOLDER NOT ENROLLED* (`104`)
@@ -98,11 +120,10 @@ HiPay fullservice statues interaction:
 - *PARTIALLY DEBITED* (`132`)
 - *AUTHENTICATION REQUESTED* (`140`)
 - *AUTHENTICATED* (`141`)
-- *AUTHORIZATION REQUESTED* (`142`)
 - *ACQUIRER FOUND* (`150`)
 - *ACQUIRER NOT FOUND* (`151`)
 - *CARD HOLDER ENROLLMENT UNKNOWN* (`160`)
 - *RISK ACCEPTED* (`161`)  
-    Transaction is not created:  
+  - Order Transaction is not created
   - Orde status *don't change*
   - Notification details are added to order history
