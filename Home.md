@@ -28,3 +28,6 @@ This document describes the requirements, general workflow and installation proc
 
 1. [[Local method]]
 2. [[Cron]]
+3. [[Logger]]
+4. [[Plugin]]
+5. [[Test suites]]

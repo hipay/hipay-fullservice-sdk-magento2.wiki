@@ -1,3 +1,11 @@
+# Platform configuration
+
+Before using HiPay Fullservice module, you need to configure required informations.
+
+## Secret passphrase
+
+A secret passphrase is required to allow notifications.  
+To do this, you must log in your HiPay Fullservice back office (https://merchant.hipay-tpp.com), click on the "_Integration_" tab, then on "_Secret Passphrase_" and enter your passphrase in the "_Data Verification_" section.
 
 ## Allow the IP addresses of your servers
 
