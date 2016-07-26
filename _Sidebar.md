@@ -11,10 +11,10 @@
 - [[Split payment]]
 
 
-##### Dev Guide
+##### Developer Guide
 
 - [[About notifications]]
 - [[Cron]]
 - [[Local method]]
 - [[Test suites]]
-- [[Misc]]
+- [[Miscellaneous]]
