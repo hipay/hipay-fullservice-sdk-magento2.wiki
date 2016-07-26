@@ -1,4 +1,4 @@
-##### User Guide
+##### User guide
 
 - [[Home]]
 - [[Disclaimer]]
@@ -11,7 +11,7 @@
 - [[Split payment]]
 
 
-##### Developer Guide
+##### Developer guide
 
 - [[About notifications]]
 - [[Cron]]
