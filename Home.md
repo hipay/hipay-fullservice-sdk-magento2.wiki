@@ -1,14 +1,14 @@
 [[images/header.jpg]]
 
-# HiPay Fullservice Module for Magento 2.0
+# HiPay Fullservice module for Magento 2.0
 
 ## Preamble
 
-The **HiPay Fullservice module for Magento 2.0** is a PHP module which allows you to accept payments in your Magento2 online store, offering innovative features to reduce shopping cart abandonment rates, optimize success rates and enhance the purchasing process on merchants’ sites to significantly increase business volumes without additional investments in the Magento2 e-commerce CMS solution.
+The **HiPay Fullservice module for Magento 2.0** is a PHP module which allows you to accept payments in your Magento 2 online store. It offers innovative features to reduce shopping cart abandonment rates, optimize success rates and enhance the purchasing process on merchants’ sites in order to significantly increase business volumes without additional investments in the Magento 2 e-commerce CMS solution.
 
 ## Objective
 
-This document describes the requirements, general workflow and installation procedure for HiPay Fullservice module Magento2.
+This document describes the requirements, general workflow and installation procedure for the HiPay Fullservice module for Magento 2.
 
 ## Table of contents
 
@@ -23,10 +23,10 @@ This document describes the requirements, general workflow and installation proc
 7. [[Manual capture and refund]]
 8. [[Split payment]]
 
-### Dev guide
+### Developer guide
 
 1. [[About notifications]]
 2. [[Cron]]
 3. [[Local method]]
 5. [[Test suites]]
-6. [[Misc]]
+6. [[Miscellaneous]]
