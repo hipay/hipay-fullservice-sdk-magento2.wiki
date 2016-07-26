@@ -1,14 +1,14 @@
-## Module Installation
+## Module installation
 
 The installation steps are not final.  
-For now, HiPay Fullservice module and SDK are **not packaged in packagist**.  
-So, you need to add two new repositories to your composer.json and run installation from composer command.
+For now, the HiPay Fullservice module and SDK are **not packaged in Packagist**.  
+Therefore, you need to add two new repositories to your composer.json file and run installation from Composer command line.
 
 ### Composer
 
 Enter in your document root directory.
 
-##### Add new Repositories  
+##### Add new repositories  
 
   + With command line, run:
 
@@ -42,14 +42,14 @@ composer require hipay/hipay-fullservice-sdk-magento2 dev-master
 ```
 **Note:**  
 You can change the branch if you need.  
-*Eg. `composer require hipay/hipay-fullservice-sdk-magento2 dev-develop`*
+*E.g.: `composer require hipay/hipay-fullservice-sdk-magento2 dev-develop`*
 
-After composer installation, you must to run this command lines:  
+After composer installation, you must run these command lines:  
 `bin/magento module:enable --clear-static-content HiPay_FullserviceMagento`  
 `bin/magento setup:upgrade`  
 `bin/magento cache:clean`  
 
-If not errors displayed, the module is installed.  
+If no errors are displayed, the module is installed.  
 Go to your Admin area.
 
 # Next step
