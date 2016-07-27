@@ -15,7 +15,7 @@ Before describing the configuration fields for each method, you need to know the
 
 #### HOSTED type
 
-A *HOSTED* payment method will redirect your customers to a hosted payment page with a credit card form or will display it in iframe (according to configuration).  
+A *HOSTED* payment method will redirect your customers to a hosted payment page with a credit card form or will display it in iFrame (according to configuration).  
 For this method type, PCI compliance is not required.
 
 #### API type
@@ -40,7 +40,7 @@ All methods have basic configuration like native magento2 payment methods config
 |Cancel pending order|Cancel orders pending because the customer did not validate the payment. For more information, please refer to the [[Cron]] section of the Developer guide. |
 |Payment products|Allowed payment products. E.g.: Visa, MasterCard, Sisal...|
 |Use 3-D Secure|Configure 3-D Secure. See more configuration details below.|
-|3-D Secure rules|Set custom rules to activate or not 3-D Secure mode|
+|Rules 3-D Secure|Set custom rules to activate or not 3-D Secure mode|
 |Use Oneclick|Enable/Disable Oneclick mode. See more configuration details below.|
 |Rules Oneclick|Configure Rules to activate or not oneclick mode|
 |Payment from Applicable Countries|Limit allowed countries|
