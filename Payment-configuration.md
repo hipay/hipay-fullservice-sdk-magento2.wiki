@@ -128,7 +128,7 @@ If the Oneclick option is enabled, your system will create an "alias" for the cr
 
 [[images/front_oneclick_not_selected.png]]
 
-Customer can delete them from his account.  
+Customers can delete them from their account.  
 
 [[images/customer_ccards.png]]
 
