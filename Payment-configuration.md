@@ -33,23 +33,23 @@ All methods have basic configuration like native magento2 payment methods config
 |Title|Title display in front|
 |Payment Action|Authorization or Sale. See more configuration details below.|
 |New Order Status|Order Status to set when order is created before payment. *Pending* by default.|
-|Order status when payment accepted|Order Status to set to the order when transaction is successful. *Processing* by default|
-|Order status when payment refused|Order Status to set to the order when transaction fails. *On Hold* by default|
-|Order status when payment cancelled|Order Status to set to the order when transaction is cancelled by user. *Cancelled* by default|
-|Hipay status to validate order|By default, all orders are validated/invoiced during notifications when status *Capture* (118) is sent from the HiPay platform (~10 min. after capture is requested). But you can change this pattern by selecting "Capture Requested". In this case, order is validated/invoiced directly upon *Capture Requested* (117) status |
-|Cancel pending order|Cancel orders pending because the customer did not validate the payment. For more information, please refer to the [[Cron]] section of the Developer guide. |
+|Order status when payment accepted|Order status to set to the order when transaction is successful. *Processing* by default|
+|Order status when payment refused|Order status to set to the order when transaction fails. *On Hold* by default|
+|Order status when payment cancelled|Order Status to set to the order when transaction is canceled by the user. *Canceled* by default|
+|Hipay status to validate order|By default, all orders are validated/invoiced during notifications when status *Capture* (118) is sent from the HiPay platform (~10 min. after capture is requested). You can change this pattern by selecting "Capture Requested". In this case, order is validated/invoiced directly upon *Capture Requested* (117) status |
+|Cancel pending order|Cancel orders pending because the customer did not validate the payment. For more information, please refer to the [[Cron]] section of the Developer guide.|
 |Payment products|Allowed payment products. E.g.: Visa, MasterCard, Sisal...|
 |Use 3D Secure|Configure 3-D Secure. See more configuration details below.|
-|Rules 3D Secure|Set custom rules to activate or not 3-D Secure mode|
+|Rules 3D Secure|Set custom rules to activate or not 3-D Secure mode.|
 |Use Oneclick|Enable/Disable Oneclick mode. See more configuration details below.|
-|Rules Oneclick|Configure Rules to activate or not Oneclick mode|
-|Payment from Applicable Countries|Limit allowed countries|
-|Payment from Specific Countries|Select allowed countries|
+|Rules Oneclick|Configure rules to activate or not Oneclick mode.|
+|Payment from Applicable Countries|Limit allowed countries.|
+|Payment from Specific Countries|Select allowed countries.|
 |Minimum Order Total| Minimum order total to activate payment method|
 |Maximum Order Total| Maximum order total to activate payment method|
 |Sort Order|Configure sort order with other payment methods in front|
-|Debug|Enable/Disable debug mode (it logs queries).|
-|Environment|Stage or Prod. On Stage mode tests api endpoint and your tests credentials are used.|
+|Debug|Enable/Disable debug mode (which logs queries).|
+|Environment|Stage or Production. In Stage mode, test API endpoint and your test credentials are used.|
 
 [[images/general_config_1.png]]
 
@@ -64,7 +64,7 @@ Specific HOSTED configuration fields.
 |Display card selector|Allow to display card selector on hosted page.|
 |Custom CSS url|You can customize hosted page with an CSS url. Important, HTTPS protocol is required|
 |Template type|Hosted page template style|
-|Display hosted page in Iframe|By default, hosted type redirect your customer to an hosted payment page but with iframe mode, this hosted page is displayed in an iframe directly on your website.|
+|Display hosted page in iFrame|By default, hosted type redirect your customer to an hosted payment page but with iframe mode, this hosted page is displayed in an iframe directly on your website.|
 |iFrame Width|Width of the iframe. If iframe mode is enabled.|
 |iFrame Height|height of the iframe. If iframe mode is enabled.|
 |iFrame Style|*Style* attribute's value of the iframe. If iframe mode is enabled.|
