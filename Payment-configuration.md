@@ -2,10 +2,10 @@
 
 In the Magento Admin Portal, select:  
 ```
-Stores => Configuration => Sales[Payment Methods]
+Stores => Configuration => Sales [Payment Methods]
 ```
 
-Here, you can see all the HiPay Fullservice payment methods.
+You can then see all the HiPay Fullservice payment methods.
 
 [[images/all_methods.png]]
 
@@ -20,7 +20,7 @@ For this method type, PCI compliance is not required.
 
 #### API type
 
-An *API* payment method embeds a credit card form directly on your website.  
+An *API* payment method will embed a credit card form directly on your website.  
 For this method type, your website needs to be PCI compliant.
 
 ## General configuration
@@ -31,17 +31,17 @@ All methods have basic configuration like native magento2 payment methods config
 |-----|----|
 |Enabled|Enable/Disable payment method|
 |Title|Title display in front|
-|Payment Action|Authorization or Sale. See More configuration details below|
-|New Order Status|Order Status to set when order is created before payment. *Pending* by default|
+|Payment Action|Authorization or Sale. See more configuration details below.|
+|New Order Status|Order Status to set when order is created before payment. *Pending* by default.|
 |Order status when payment is accepted|Order Status to set to the order when transaction is successful. *Processing* by default|
 |Order status when payment is refused|Order Status to set to the order when transaction fails. *On Hold* by default|
-|Order status when payment is cancelled|Order Status to set to the order when transaction is cancelled by user. *Canceled* by default|
-|Hipay status to validate order|By default, all orders are validated/invoiced during notifications when status *Capture* (118) is sent from HiPay Platform (~10 mns after capture is requested). But you can change this behavior by selecting "Capture Requested" value. In this case, order is validated/invoiced directly on status *Capture Requested* (117)|
-|Cancel pending order|Cancel orders stayed in pending because customer not validated payment. More infos in Dev guide [[Cron]] section |
-|Payment products|Allowed payment products. Like Visa,Mastercard,Sisal etc...|
-|Use 3D Secure|Configure 3D secure behavior. See More configuration details below|
-|Rules 3D Secure|Set custom rules to activate or not 3D secure mode|
-|Use Oneclick|Enable/Disable Oneclick mode. See More configuration details below|
+|Order status when payment is cancelled|Order Status to set to the order when transaction is cancelled by user. *Cancelled* by default|
+|HiPay status to validate order|By default, all orders are validated/invoiced during notifications when status *Capture* (118) is sent from the HiPay platform (~10 min. after capture is requested). But you can change this pattern by selecting "Capture Requested". In this case, order is validated/invoiced directly upon *Capture Requested* (117) status |
+|Cancel pending order|Cancel orders pending because the customer did not validate the payment. For more information, please refer to the [[Cron]] section of the Developer guide. |
+|Payment products|Allowed payment products. E.g.: Visa, MasterCard, Sisal...|
+|Use 3-D Secure|Configure 3-D Secure. See more configuration details below.|
+|3-D Secure rules|Set custom rules to activate or not 3-D Secure mode|
+|Use Oneclick|Enable/Disable Oneclick mode. See more configuration details below.|
 |Rules Oneclick|Configure Rules to activate or not oneclick mode|
 |Payment from Applicable Countries|Limit allowed countries|
 |Payment from Specific Countries|Select allowed countries|
