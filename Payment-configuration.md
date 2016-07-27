@@ -55,7 +55,7 @@ All methods have basic configuration like native magento2 payment methods config
 
 [[images/general_config_2.png]]
 
-## HOSTED type configuration
+## HOSTED-type configuration
 
 Specific HOSTED configuration fields.
 
@@ -87,22 +87,22 @@ Specific API configuration fields.
 
 ## 3-D Secure activation
 
-You can select between 5 options:  
+You can choose between 5 options:  
 
-1. **Disabled**: Bypass 3-D Secure authentication.
+1. **Disabled**: To bypass 3-D Secure authentication.
 2. **Try to enable for all transactions**: 3-D Secure authentication if available.
 3. **Force for configured 3ds rules**: 3-D Secure authentication mandatory if rule is valid.
 4. **Force for all transactions**: 3-D Secure authentication mandatory.
 
 [[images/3dsecure_options.png]]
 
-Rules configuration have the same process that magento2 price rules.
+Rules configuration follows the same process as Magento 2 price rules.
 
 [[images/3dsecure_rules.png]]
 
 ## "Sales" mode (direct capture)
 
-When making a purchase with the "sale" mode, the capture is automatically requested right after authorization. Please refer to the HiPayTPP-GatewayAPI documentation, chapter 3.1 "Request a New Order" (operation).
+When making a purchase with the "Sales" mode, the capture is automatically requested right after authorization. Please refer to the HiPay TPP - Payment Gateway API documentation, chapter 3.1 "Request a New Order" (operation).
 
 If the payment fails, the customer is redirected to an error page and the status is defined as "_CANCELED_".
 
@@ -110,19 +110,19 @@ If successful, the customer is redirected to the success page and the status is 
 
 ## "Authorization" mode
 
-When making a purchase with the "authorization" mode, the transaction status will be "_AUTHORIZED_" until you ask for the capture. Please refer to the HiPayTPP-GatewayAPI documentation, chapter 3.1 "Request a New Order" (operation).
+When making a purchase with the "Authorization" mode, the transaction status will be "_AUTHORIZED_" until you ask for the capture. Please refer to the HiPay TPP - Payment Gateway API documentation, chapter 3.1 "Request a New Order" (operation).
 
-The customer is not charged directly: you have 7 days to "capture" this order and charge the customer. Otherwise, the order is cancelled.
+Customers are not charged directly: you have 7 days to "capture" the order and charge the customer. Otherwise, the order is cancelled.
 
 If the authorization fails, the customer is redirected to an error page and the status is defined as "_CANCELED_".
 
 If the authorization is successful, the customer is redirected to the success page and the status is defined as "_AUTHORIZED_".
 
-To capture the transaction, see [[Manual capture and refund]]
+To capture the transaction, see [[Manual capture and refund]].
 
-## One-Click (only available for credit card payment methods)
+## Oneclick (only available for credit card payment methods)
 
-If the One-Click option is enabled, your system will create an "alias" for the credit card. Customers will thus be able to use a saved credit card for their second transaction and won't need to fill in all the payment data again.
+If the Oneclick option is enabled, your system will create an "alias" for the credit card. Customers will thus be able to use a saved credit card for their second transaction and won't need to fill in all the payment data again.
 
 [[images/front_oneclick_selected.png]]
 
@@ -133,5 +133,5 @@ Customer can delete them from his account.
 [[images/customer_ccards.png]]
 
 # Next step
-When you're done with installation/configuration part, you can begin to use the module.  
+When you're done with the installation/configuration part, you can start using the module.  
 Learn more: [[Manual capture and refund]], [[Split Payment]]
