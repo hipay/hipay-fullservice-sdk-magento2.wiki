@@ -1,27 +1,27 @@
 # Payment methods configuration
 
-Go in your admin area and in the menu select:  
+In the Magento Admin Portal, select:  
 ```
 Stores => Configuration => Sales[Payment Methods]
 ```
 
-Here, you can see all HiPay Fullservice payment methods.
+Here, you can see all the HiPay Fullservice payment methods.
 
 [[images/all_methods.png]]
 
-Before describe configuration fields for each methods, you need to know difference between *HOSTED* and *API* methods types.
+Before describing the configuration fields for each method, you need to know the difference between *HOSTED* and *API* method types.
 
 ## Definitions
 
-#### HOSTED Type
+#### HOSTED type
 
-A payment method *HOSTED* type will redirect your customer to a hosted payment page with credit card form or display it in iframe (according to configuration).  
+A *HOSTED* payment method will redirect your customers to a hosted payment page with a credit card form or will display it in iframe (according to configuration).  
 For this method type, PCI compliance is not required.
 
-#### API Type
+#### API type
 
-A payment method *API* type present credit card from directly on your website.  
-But your website need to be PCI compliance.
+An *API* payment method embeds a credit card form directly on your website.  
+For this method type, your website needs to be PCI compliant.
 
 ## General configuration
 
