@@ -61,31 +61,31 @@ Specific HOSTED configuration fields.
 
 |Field|Description|
 |-----|----|
-|Display card selector|Allow to display card selector on hosted page.|
-|Custom CSS url|You can customize hosted page with an CSS url. Important, HTTPS protocol is required|
-|Template type|Hosted page template style|
-|Display hosted page in iFrame|By default, hosted type redirect your customer to an hosted payment page but with iframe mode, this hosted page is displayed in an iframe directly on your website.|
-|iFrame Width|Width of the iframe. If iframe mode is enabled.|
-|iFrame Height|height of the iframe. If iframe mode is enabled.|
-|iFrame Style|*Style* attribute's value of the iframe. If iframe mode is enabled.|
-|Wrapper iFrame Style|*Style* attribute's value of the iframe's wrapper. If iframe mode is enabled.|
+|Display card selector|Allows to display card selector on a hosted page.|
+|Custom CSS url|Hosted pages can be customized with a CSS URL. Important: HTTPS protocol is required|
+|Template type|Hosted page template type|
+|Display hosted page in iFrame|By default, a hosted payment method redirects your customers to a hosted payment page, but in iFrame mode, this hosted page is displayed in an iFrame directly on your website.|
+|iFrame Width|Width of the iFrame (if iFrame mode is enabled)|
+|iFrame Height|Height of the iFrame (if iFrame mode is enabled).|
+|iFrame Style|*Style* attribute's value of the iFrame (if iFrame mode is enabled)|
+|Wrapper iFrame Style|*Style* attribute's value of the iFrame wrapper (if iFrame mode is enabled)|
 
 [[images/hosted_config.png]]
 
-## API type configuration
+## API-type configuration
 
 Specific API configuration fields.
 
 |Field|Description|
 |-----|----|
-|Display card owner|Display field form for card owner full name|
+|Display card owner|Display field form for card owner's full name|
 
 [[images/api_config.png]]
 
 
 # More configuration details
 
-## 3D secure activation
+## 3-D Secure activation
 
 You can select between 5 options:  
 
