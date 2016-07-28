@@ -1,4 +1,4 @@
-# Split payment
+# Split payments
 
 ## How it's work
 
