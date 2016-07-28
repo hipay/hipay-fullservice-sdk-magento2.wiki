@@ -21,7 +21,7 @@ This document describes the requirements, general workflow and installation proc
 5. [[Module configuration]]
 6. [[Payment configuration]]
 7. [[Manual capture and refund]]
-8. [[Split payment]]
+8. [[Split payments]]
 
 ### Developer guide
 
