@@ -8,7 +8,7 @@
 - [[Module configuration]]
 - [[Payment configuration]]
 - [[Manual capture and refund]]
-- [[Split payment]]
+- [[Split payments]]
 
 
 ##### Developer guide
