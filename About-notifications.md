@@ -9,10 +9,10 @@ For more information, you can see the treatment in Model [Notify](src/Model/Noti
 ### Transaction statuses
 
 All HiPay Fullservice transaction statuses are processed, but not all of them interact with Magento order statuses.  
-This treatment occur only when notification is received.  
+This treatment occurs only when notification is received.  
 
 When a status is in process, a Magento payment transaction is created.  
-Otherwise, we just add a new order history record with notifications information.  
+Otherwise, we just add a new order history record with notification information.  
 
 #### HiPay Fullservice statuses behaviors:
 
@@ -20,46 +20,46 @@ Otherwise, we just add a new order history record with notifications information
 
 - Order Transaction type **"Denied"** is created
 - Order Transaction is closed
-- If invoice in status *pending* exists, it's canceled
-- The order status change to status selected in configuration for the current payment method.
+- Invoice in *pending* status, if any, is canceled
+- Order status changes to the status selected in configuration for the current payment method.
 
 
-##### AUTHORIZED AND PENDING (112) and PENDING PAYMENT (200)  
+##### AUTHORIZED AND PENDING (112) and PENDING PAYMENT (200) 
 
 - Order Transaction type **"Authorization"** is created
-- Order Transaction is in *pending*
+- Order Transaction is *pending*
 - Order Transaction isn't closed
-- Order status change to `Pending Review`
+- Order status changes to `Pending Review`
 - Invoice isn't created
 
 ##### AUTHORIZATION REQUESTED (142)
 - Order Transaction is not created
-- Order status change to `Authorization Requested`
+- Order status changes to `Authorization Requested`
 - Notification details are added to order history
 
 
 ##### REFUSED (113),AUTHORIZATION_REFUSED (163), CAPTURE_REFUSED (163)  
 
 - Order Transaction is *not created*:  
-- The order is set to status configured.
+- Order is set to the status configured.
 - If invoice exists, it's canceled.
 
 ##### CANCELLED (115)
 
 - Order Transaction is *not created*:  
-- The order is set to status configured.
+- Order is set to the status configured.
 - If invoice exists, it's canceled.
 
 ##### EXPIRED (114)
 
 - Order Transaction type **"Void"** is created if parent transaction exists and is authorization
-- The order is set to status `Processing` by magento2
+- Order is set to status `Processing` by Magento 2
 
 
 ##### AUTHORIZED (116)  
 - Order Transaction type **"Authorization"** is created:
 - Order Transaction is open
-- Order status change to `Authorized`
+- Order status changes to `Authorized`
 - Invoice isn't created
 
 
@@ -67,25 +67,25 @@ Otherwise, we just add a new order history record with notifications information
 
 If validation status is set to `Capture`:  
 - Order Transaction is not created
-- Order status change to `Capture requested`
+- Order status changes to `Capture requested`
 - Notification details are added to order history
 
-Else if validation status is set to `Capture requested`, see `Captured` Status behavior below.
+Otherwise, if validation status is set to `Capture requested`, please see `Captured` Status behavior below.
 
 
 ##### CAPTURED (118) and PARTIALLY CAPTURED (119)  
 
 - Order Transaction type **"Capture"** is created
 - Order Transaction is closed
-- Order status change to `Processing` or `Partially captured`
-- Invoice complete/partial is created
+- Order status changes to `Processing` or `Partially captured`
+- Complete/partial invoice is created
 - if is split payment, it saved.
 
 
 ##### REFUND REQUESTED (124)  
 
 - Order Transaction is not created  
-- Order status change to `Refund requested`
+- Order status changes to `Refund requested`
 - Notification details are added to order history
 
 
@@ -93,13 +93,13 @@ Else if validation status is set to `Capture requested`, see `Captured` Status b
 
   - Order Transaction type **"Capture"** is created
   - Order Transaction is closed
-  - Order status change to `Processing` or `Partially refunded`
-  - Invoice complete/partial is created
+  - Order status changes to `Processing` or `Partially refunded`
+  - Complete/partial invoice is created
 
 ##### REFUND REFUSED (117)  
 
 - Order Transaction is not created  
-- Order status change to `Refund refused`
+- Order status changes to `Refund refused`
 - Notification details are added to order history
 
 #### Other statuses
@@ -125,5 +125,5 @@ Else if validation status is set to `Capture requested`, see `Captured` Status b
 - *CARD HOLDER ENROLLMENT UNKNOWN* (`160`)
 - *RISK ACCEPTED* (`161`)  
   - Order Transaction is not created
-  - Order status *don't change*
+  - Order status *doesn't change*
   - Notification details are added to order history
