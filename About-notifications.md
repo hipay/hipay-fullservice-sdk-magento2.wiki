@@ -6,13 +6,13 @@ It is protected by an encrypted passphrase: don't forget to enter it in your Mag
 
 For more information, you can see the treatment in Model [Notify](src/Model/Notify.php).
 
-### Transaction statues
+### Transaction statuses
 
-All HiPay Fullservice transactions statues are processed but not all them interact with Magento order statues.  
-This treatment occur only when notification is received..  
+All HiPay Fullservice transaction statuses are processed, but not all of them interact with Magento order statuses.  
+This treatment occur only when notification is received.  
 
-When a status is processing, we create a magento payment transaction.  
-Else we just add a new order history record with notifications information.  
+When a status is in process, a Magento payment transaction is created.  
+Otherwise, we just add a new order history record with notifications information.  
 
 #### HiPay Fullservice statuses behaviors:
 
@@ -102,7 +102,7 @@ Else if validation status is set to `Capture requested`, see `Captured` Status b
 - Order status change to `Refund refused`
 - Notification details are added to order history
 
-#### Others statues
+#### Other statuses
 - *CREATED* (`101`)
 - *CARD HOLDER ENROLLED* (`103`)
 - *CARD HOLDER NOT ENROLLED* (`104`)
@@ -125,5 +125,5 @@ Else if validation status is set to `Capture requested`, see `Captured` Status b
 - *CARD HOLDER ENROLLMENT UNKNOWN* (`160`)
 - *RISK ACCEPTED* (`161`)  
   - Order Transaction is not created
-  - Orde status *don't change*
+  - Order status *don't change*
   - Notification details are added to order history
