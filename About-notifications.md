@@ -1,10 +1,10 @@
-### Payment Notifications
+### Payment notifications
 
-During payment workflow, order status is updated only with HiPay Fullservice notifications.   
-The endpoint of notification is `http://yourawesomewebsite.com/hipay/notify/index`.  
-It is protected by a passphrase encrypted. So don't forget to enter it in your Magento ([[Module-configuration]]) and HiPay BO ([[Platform-configuration]]).  
+During the payment workflow, the order status is updated only through HiPay Fullservice notifications.   
+The endpoint for notifications is `http://yourawesomewebsite.com/hipay/notify/index`.  
+It is protected by an encrypted passphrase: don't forget to enter it in your Magento ([[Module-configuration]]) and HiPay ([[Platform-configuration]]) back offices.  
 
-For more informations, you can see the treatment in Model [Notify](src/Model/Notify.php).
+For more information, you can see the treatment in Model [Notify](src/Model/Notify.php).
 
 ### Transaction statues
 
@@ -12,9 +12,9 @@ All HiPay Fullservice transactions statues are processed but not all them intera
 This treatment occur only when notification is received..  
 
 When a status is processing, we create a magento payment transaction.  
-Else we just add a new order history record with notifications informations.  
+Else we just add a new order history record with notifications information.  
 
-#### HiPay Fullservice statues behaviors:
+#### HiPay Fullservice statuses behaviors:
 
 ##### BLOCKED (110) and DENIED (111)
 
