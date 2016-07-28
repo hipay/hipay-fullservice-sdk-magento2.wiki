@@ -1,20 +1,20 @@
-### Local payment easy managment
+### Local payment easy management
 
-You simlply add a new local payment method based on Fullservice `API` or `HOSTED`.  
-Steps below explain how to add it:
+Simply add a new local payment method based on the Fullservice `API` or `HOSTED` method.  
+To do so, please follow the steps below.
 
 #### HOSTED METHOD
 
-##### Method class
+##### Class method
 
-You need to create a new PHP class in `src/Model/Method` directory.  
+You need to create a new PHP class in the `src/Model/Method` directory.  
 This class must inherit [CcMethod](src/Model/CcMethod.php) or [HostedMethod](src/Model/HostedMethod.php).
-The minimum required it's to enter a code for this method.
+The minimum requirement is to enter a code for this method.
 
-But if you need to customize payment feature like 3ds, you need to override protected variables or public method;
-All payment feature are initialy declared in abstract call [FullserviceMethod](src/Model/FullserviceMethod.php).
+Yet, if you need to customize payment features like 3-DS, you need to override the protected variables or public method.
+All payment features are initially declared in abstract call [FullserviceMethod](src/Model/FullserviceMethod.php).
 
-See example below with *Sisal* in `HOSTED` mode:  
+Please see the example below with *Sisal* in `HOSTED` mode:  
 
 
 ```php
@@ -54,15 +54,15 @@ class Sisal extends HostedMethod{
 
 ##### Method configuration 
 
-In Magento2 you can import content of a file configuration in an another file.
-This done with `include` XML tag in configuration file.  
-You can see in [src/etc/adminhtml/system](src/etc/adminhtml/system) directory the list of segmented configurations files.
+In Magento 2, you can import the content of a configuration file to another file.
+To do so, `include` XML tag in the configuration file.  
+A list of segmented configuration files is available in the [src/etc/adminhtml/system](src/etc/adminhtml/system) directory.
 
 
-So now, create your payment method configuration file and save it in `src/etc/adminhtml/system`.  
-Don't forget to enter your method code in `id` attribute of `groups` tag and to change the `label` tag.
+Then create your payment method configuration file and save it in `src/etc/adminhtml/system`.  
+Don't forget to enter your method code in the `id` attribute of `groups` tag and to change the `label` tag.
 
-Example for Sisal method with a minimum configuration:
+Example for the Sisal method with a minimum configuration:
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -101,7 +101,7 @@ Example for Sisal method with a minimum configuration:
 </include>
 ```
  
-And include this configuration file in payment section of [system.xml](src/etc/adminhtml/system.xml):
+Make sure to include this configuration file in the payment section of [system.xml](src/etc/adminhtml/system.xml):
 
 ```xml
 <section id="payment">
@@ -112,7 +112,7 @@ And include this configuration file in payment section of [system.xml](src/etc/a
 </section>
 ``` 
 
-For gloab declaration of your payment method, you should add a node in [payment.xml](src/etc/payment.xml):
+For global declaration of your payment method, you should add a node to [payment.xml](src/etc/payment.xml):
 
 ```xml
 <payment xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -132,7 +132,7 @@ For gloab declaration of your payment method, you should add a node in [payment.
 </payment>
 ```
 
-Finally, enter method's default configuration node in [config.xml](src/etc/config.xml):
+Finally, enter the method default configuration node in [config.xml](src/etc/config.xml):
 
 
 ```xml
