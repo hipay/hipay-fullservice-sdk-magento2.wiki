@@ -159,20 +159,20 @@ Finally, enter the method default configuration node in [config.xml](src/etc/con
 ```
 
 You need to report the method model created previously in `model` tag.  
-Payment method class is used to add the map specifique payment method request attributes.  
+The Payment method class is used to add the map specific payment method request attributes.  
 
-The `payment_products` tag is used to display payment methods in payment form.  
+The `payment_products` tag is used to display payment methods in the payment form.  
 In our *Sisal* example, we limit to `sisal` product code.  
-`display_selector` is alose disabled with zero value.  
+`display_selector` is also disabled with a zero value.  
 
-If the local method need some custom configurations, you can report it here.  
-For example, Sisal do not allow a transaction more than 1000 euro.  
-So we have enter `max_order_total` and `allowed_currencies` tags with custom data.
+If the local method needs custom configurations, you can report it here.  
+For example, Sisal does not allow a transaction over 1,000 euros.  
+Therefore, we have entered custom data in the `max_order_total` and `allowed_currencies` tags.
 
-##### Add javascript client template
+##### Add a JavaScript client template
 
-Magento2 provide a javascript templating engine based on knockout.js.
-To display the local payment method for this type of template, you need to declare you payment method in render list in [hipay-methods.js](src/view/frontend/web/js/view/payment/hipay-methods.js).
+Magento 2 provides you with a JavaScript templating engine based on knockout.js.
+To display a local payment method for this type of templates, you need to declare your payment method in the Render List in [hipay-methods.js](src/view/frontend/web/js/view/payment/hipay-methods.js).
 
 ```javascript
 define(
@@ -207,7 +207,7 @@ define(
 ```
 
 
-In your declaration, you must to enter a component name, you can override hipay-hosted like [hipay-sisal.js](src/view/frontend/web/js/view/payment/method-renderer/hipay-sisal.js):
+In your declaration, you must enter a component name; you can override hipay-hosted like [hipay-sisal.js](src/view/frontend/web/js/view/payment/method-renderer/hipay-sisal.js):
 
 ```javascript
 
@@ -233,7 +233,7 @@ define(
 );
 ```
 
-If you want to create your custom template, put its name in default value template and create your file in `src/view/frontend/web/template/payment/` .
+If you want to create a custom template, put its name in default value template and create your file in `src/view/frontend/web/template/payment/`.
 
 Finally, enter a node in [checkout_index_index.xml](src/view/frontend/layout/checkout_index_index.xml) to merge your method render.
 
@@ -263,16 +263,16 @@ Finally, enter a node in [checkout_index_index.xml](src/view/frontend/layout/che
 
 #### API METHOD
 
-API METHOD is used to **request a new order** to TPP Fullservice API.
-As the same way CcMethod, you can provide form field on checkout.
+The API METHOD is used to **request a new order** to the HiPay Fullservice API.
+As with CcMethod, you can provide form field on the checkout.
 
-Examples are based on Qiwi Wallet payment method.
+Examples are based on the Qiwi Wallet payment method.
 
-##### Method Class
+##### Method class
 
-Follow the same steps that HOSTED METHOD but override directly [FullserviceMethod.php](src/Model/FullserviceMethod.php).
+Follow the same steps than for the HOSTED METHOD, but directly override [FullserviceMethod.php](src/Model/FullserviceMethod.php).
 
-See example below with *Qiwi Wallet* in `API` mode:  
+Please see the example below with *Qiwi Wallet* in `API` mode:  
 
 ```php
 namespace Hipay\FullserviceMagento\Model\Method;
@@ -316,9 +316,9 @@ The import point here is `$_additionalInformationKeys` property. All contained k
 
 #####  Method configuration 
 
-Do the same that HOSTED METHOD.  Just remove not used tags in system.xml (qiwi-wallet.xml here) and config.xml.
+Follow the same steps than for the HOSTED METHOD. Just remove unused tags in system.xml (qiwi-wallet.xml here) and config.xml.
 
-Set `model` and `payment_method` values in config.xml .
+Set `model` and `payment_method` values in config.xml.
 
 ```xml
 <hipay_qiwiwallet>
@@ -338,7 +338,7 @@ Set `model` and `payment_method` values in config.xml .
 </hipay_qiwiwallet>
 ```
 
-Change `id` in qiwi-wallet.xml.  In this case, we no need custom fields:  
+Change `id` in qiwi-wallet.xml. In this case, we do not need custom fields:  
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
