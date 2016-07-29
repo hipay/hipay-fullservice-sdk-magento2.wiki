@@ -370,10 +370,10 @@ Change `id` in qiwi-wallet.xml. In this case, we do not need custom fields:
 Don't forget to add your method in [payment.xml](src/etc/payment.xml) and include [qiwi-wallet.xml](src/etc/adminhtml/system/method/qiwi-wallet.xml) file in [system.xml](src/etc/adminhtml/system.xml).
 
 
-##### Add javascript client template
+##### Add JavaScript client template
 
-It's globaly the same method as for HOSTED METHOD but you have to code for validation form and data to send in renderer javascript file.  
-And create yout html template to add your form fields.   
+Overall, it is the same method as for the HOSTED METHOD, but you have to code for validation form and data to send in the renderer JavaScript file.  
+Then create your html template to add your form fields.   
 
 
 [hipay-qiwiwallet.js](src/view/frontend/web/js/view/payment/method-renderer/hipay-qiwiwallet.js)  
