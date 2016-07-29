@@ -1,6 +1,6 @@
 # Test suites
 
-HiPay Fullservice Modeul include units and functionals test suites.
+The HiPay Fullservice module includes unit and functional test suites.
 
 
 ## Units tests
