@@ -10,7 +10,7 @@ NOTE: If you select a custom item quantity, you can do a partial capture.
 [[images/capture_manual.png]]
 
 You can also do the “capture” directly in your HiPay Fullservice back office. The order will be automatically updated in your Magento 2 back office.  
-NOTE: It only works for total captures (not partial)!
+NOTE: It only works for total captures (not partial).
 
 [[images/capture_manual_tpp.png]]
 
@@ -23,6 +23,6 @@ NOTE: If you select a custom item quantity, you can do a partial refund.
 [[images/refund_manual.png]]
 
 You can also do the "refund" directly in your HiPay Fullservice back office. The order will be automatically updated in your Magento 2 back office.  
-NOTE: It only works for total captures (not partial)!
+NOTE: It only works for total refunds (not partial).
 
 [[images/refund_manual_tpp.png]]
