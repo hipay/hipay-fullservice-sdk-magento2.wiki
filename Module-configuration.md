@@ -3,7 +3,7 @@
 Before using the HiPay Fullservice module for Magento 2, the following settings are required and must be configured:
 
 1. Credentials configuration,
-2. Fraud e-mails configuration.
+2. Fraud emails configuration.
 
 In your Magento Admin Panel, select:  
 ```
