@@ -19,14 +19,14 @@ This document describes the requirements, general workflow and installation proc
 3. [[Platform configuration]]
 4. [[Module installation]]
 5. [[Module configuration]]
-6. [[Payment configuration]]
+6. [[Payment methods configuration]]
 7. [[Manual capture and refund]]
 8. [[Split payments]]
 
 ### Developer guide
 
 1. [[About notifications]]
-2. [[Cron]]
+2. [[Cron configuration and task information]]
 3. [[Local payment methods]]
 5. [[Test suites]]
 6. [[Miscellaneous]]
