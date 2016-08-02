@@ -20,7 +20,7 @@ Otherwise, we just add a new order history record with notification information.
 
 - Transaction order **"Denied"** status is created
 - Transaction order is closed
-- Invoice in *pending* status, if any, is canceled
+- Invoice in *pending* status, if any, is cancelled
 - Order status changes to the status selected in configuration for the current payment method
 
 
@@ -52,7 +52,7 @@ Otherwise, we just add a new order history record with notification information.
 
 ##### EXPIRED (114)
 
-- Transaction order **"Void"** status is created if parent transaction exists and is Authorization
+- Transaction order **"Void"** status is created if a parent transaction exists and is Authorization
 - Order is set to status `Processing` by Magento 2
 
 
