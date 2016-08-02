@@ -27,6 +27,6 @@ This document describes the requirements, general workflow and installation proc
 
 1. [[About notifications]]
 2. [[Cron]]
-3. [[Local method]]
+3. [[Local payment methods]]
 5. [[Test suites]]
 6. [[Miscellaneous]]
