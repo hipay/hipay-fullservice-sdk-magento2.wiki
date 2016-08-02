@@ -18,47 +18,47 @@ Otherwise, we just add a new order history record with notification information.
 
 ##### BLOCKED (110) and DENIED (111)
 
-- Order Transaction **"Denied"** status is created
-- Order Transaction is closed
+- Transaction order **"Denied"** status is created
+- Transaction order is closed
 - Invoice in *pending* status, if any, is canceled
 - Order status changes to the status selected in configuration for the current payment method
 
 
 ##### AUTHORIZED AND PENDING (112) and PENDING PAYMENT (200) 
 
-- Order Transaction **"Authorization"** status is created
-- Order Transaction is *pending*
-- Order Transaction is not closed
+- Transaction order **"Authorization"** status is created
+- Transaction order is *pending*
+- Transaction order is not closed
 - Order status changes to `Pending Review`
 - Invoice is not created
 
 ##### AUTHORIZATION REQUESTED (142)
-- Order Transaction is not created
+- Transaction order is not created
 - Order status changes to `Authorization Requested`
 - Notification details are added to order history
 
 
 ##### REFUSED (113), AUTHORIZATION_REFUSED (163), CAPTURE_REFUSED (163)  
 
-- Order Transaction is *not created* 
+- Transaction order is *not created* 
 - Order is set to the status configured
 - If invoice exists, it is canceled
 
 ##### CANCELLED (115)
 
-- Order Transaction is *not created* 
+- Transaction order is *not created* 
 - Order is set to the status configured
 - If invoice exists, it's canceled
 
 ##### EXPIRED (114)
 
-- Order Transaction **"Void"** status is created if parent transaction exists and is Authorization
+- Transaction order **"Void"** status is created if parent transaction exists and is Authorization
 - Order is set to status `Processing` by Magento 2
 
 
 ##### AUTHORIZED (116)  
-- Order Transaction **"Authorization"** status is created
-- Order Transaction is open
+- Transaction order **"Authorization"** status is created
+- Transaction order is open
 - Order status changes to `Authorized`
 - Invoice is not created
 
@@ -66,7 +66,7 @@ Otherwise, we just add a new order history record with notification information.
 ##### CAPTURE REQUESTED (117)  
 
 If the validation status is set to `Capture`:  
-- Order Transaction is not created
+- Transaction order is not created
 - Order status changes to `Capture requested`
 - Notification details are added to order history
 
@@ -75,8 +75,8 @@ Otherwise, if the validation status is set to `Capture requested`, please see `C
 
 ##### CAPTURED (118) and PARTIALLY CAPTURED (119)  
 
-- Order Transaction **"Captured"** status is created
-- Order Transaction is closed
+- Transaction order **"Captured"** status is created
+- Transaction order is closed
 - Order status changes to `Processing` or `Partially captured`
 - Complete/partial invoice is created
 - In case of a split payment, a new transaction is saved.
@@ -84,21 +84,21 @@ Otherwise, if the validation status is set to `Capture requested`, please see `C
 
 ##### REFUND REQUESTED (124)  
 
-- Order Transaction is not created  
+- Transaction order is not created  
 - Order status changes to `Refund requested`
 - Notification details are added to order history
 
 
 ##### REFUNDED (125) and PARTIALLY REFUNDED (126)  
 
-  - Order Transaction **"Captured"** status is created
-  - Order Transaction is closed
+  - Transaction order **"Captured"** status is created
+  - Transaction order is closed
   - Order status changes to `Processing` or `Partially refunded`
   - Complete/partial invoice is created
 
 ##### REFUND REFUSED (117)  
 
-- Order Transaction is not created  
+- Transaction order is not created  
 - Order status changes to `Refund refused`
 - Notification details are added to order history
 
@@ -124,6 +124,6 @@ Otherwise, if the validation status is set to `Capture requested`, please see `C
 - *ACQUIRER NOT FOUND* (`151`)
 - *CARD HOLDER ENROLLMENT UNKNOWN* (`160`)
 - *RISK ACCEPTED* (`161`)  
-  - Order Transaction is not created
+  - Transaction order is not created
   - Order status *does not change*
   - Notification details are added to order history
