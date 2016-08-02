@@ -1,6 +1,6 @@
 ### Local payment methods
 
-Simply add a new local payment method based on the Fullservice `API` or `HOSTED` mode.  
+Simply add a new local payment method based on the HiPay Fullservice `API` or `HOSTED` mode.  
 To do so, please follow the steps below.
 
 #### HOSTED MODE
