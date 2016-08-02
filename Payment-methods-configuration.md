@@ -15,7 +15,7 @@ Before describing the configuration fields for each payment method, please note 
 
 #### HOSTED mode
 
-A *HOSTED* payment method will redirect your customers to a hosted payment page with a payment form or will display it in iFrame (according to configuration).  
+A *HOSTED* payment method will redirect your customers to a hosted payment page with a payment form or will display it in iFrame (according to the configuration).  
 For this type of payment method, PCI compliance is not required.
 
 #### API mode
