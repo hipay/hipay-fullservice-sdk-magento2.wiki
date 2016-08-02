@@ -4,7 +4,7 @@ During the payment workflow, the order status is updated only through HiPay Full
 The endpoint for notifications is `http://yourawesomewebsite.com/hipay/notify/index`.  
 It is protected by an encrypted passphrase: don't forget to enter it in your Magento Admin Panel ([[Module configuration]]) and HiPay Fullservice back office ([[Platform configuration]]).  
 
-For more information, please see the process in the [Notify](https://github.com/hipay/hipay-fullservice-sdk-magento2/blob/master/src/Model/Notify.php) Model.
+For more information, please see the process in the [Notify](https://github.com/hipay/hipay-fullservice-sdk-magento2/blob/master/src/Model/Notify.php) model.
 
 ### Transaction statuses
 
