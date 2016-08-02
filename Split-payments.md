@@ -10,7 +10,7 @@ The order is fully invoiced (but not fully captured in the HiPay Fullservice pla
 
 The first installment is always debited on the payment date in Capture mode or when you capture manually in Authorization mode.
 
-Then, with a [[Cron]] task, each installment is debited on its respective payment date.
+Then, with a Cron task (please see [[Cron configuration and task information]]), each installment is debited on its respective payment date.
 
 ## Split payment methods
 
