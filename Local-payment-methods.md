@@ -270,7 +270,7 @@ Examples are based on the Qiwi Wallet payment method.
 
 ##### Method class
 
-Follow the same steps than for the HOSTED MODE, but directly override [FullserviceMethod.php](src/Model/FullserviceMethod.php).
+Follow the same steps as for the HOSTED MODE, but directly override [FullserviceMethod.php](src/Model/FullserviceMethod.php).
 
 Please see the example below with *Qiwi Wallet* in `API` mode:  
 
