@@ -15,6 +15,6 @@
 
 - [[About notifications]]
 - [[Cron]]
-- [[Local method]]
+- [[Local payment methods]]
 - [[Test suites]]
 - [[Miscellaneous]]
