@@ -4,7 +4,7 @@
 
 When an order is created with a HiPay Fullservice split payment method, x installments are created (x depending on the selected payment profile).
 
-A split order is validated when payment is captured.
+A split order is validated when the payment is captured.
 Upon payment capture, x installments are generated for this order.
 The order is fully invoiced (but not fully captured in the HiPay Fullservice platform) and you can get ready for shipment.
 
