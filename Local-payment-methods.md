@@ -316,7 +316,7 @@ The import point here is `$_additionalInformationKeys` property. All contained k
 
 #####  Payment method configuration 
 
-Follow the same steps than for the HOSTED MODE. Just remove unused tags in system.xml (qiwi-wallet.xml here) and config.xml.
+Follow the same steps as for the HOSTED MODE. Just remove unused tags in system.xml (qiwi-wallet.xml here) and config.xml.
 
 Set `model` and `payment_method` values in config.xml.
 
