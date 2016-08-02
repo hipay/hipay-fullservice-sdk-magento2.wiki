@@ -42,7 +42,7 @@ Otherwise, we just add a new order history record with notification information.
 
 - Transaction order is *not created* 
 - Order is set to the status configured
-- If invoice exists, it is canceled
+- If an invoice exists, it is canceled
 
 ##### CANCELLED (115)
 
