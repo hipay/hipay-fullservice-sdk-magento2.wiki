@@ -107,7 +107,7 @@ Make sure to include this configuration file in the payment section of [system.x
 <section id="payment">
 	<include path="HiPay_FullserviceMagento::system/method/hosted.xml"/>
 	<include path="HiPay_FullserviceMagento::system/method/cc.xml"/>
-	<!-- Sisal file configuration -->
+	<!-- Sisal configuration file  -->
 	<include path="HiPay_FullserviceMagento::system/method/sisal.xml"/>		
 </section>
 ``` 
