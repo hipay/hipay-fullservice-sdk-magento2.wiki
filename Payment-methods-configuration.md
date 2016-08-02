@@ -63,7 +63,7 @@ HOSTED configuration specific fields
 |-----|----|
 |Display card selector|Allows to display card selector on a hosted page.|
 |Custom CSS url|Hosted pages can be customized with a CSS URL. Important: HTTPS protocol is required.|
-|Template type|Hosted-mode page template|
+|Template type|Hosted page template|
 |Display hosted page in iFrame|By default, a hosted payment method redirects your customers to a hosted payment page, but in iFrame mode, this hosted page is displayed in an iFrame directly on your website.|
 |iFrame Width|Width of the iFrame (if iFrame mode is enabled)|
 |iFrame Height|Height of the iFrame (if iFrame mode is enabled)|
