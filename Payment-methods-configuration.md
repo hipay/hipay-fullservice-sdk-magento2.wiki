@@ -91,7 +91,7 @@ You can choose between 5 options:
 
 1. **Disabled** (to bypass 3-D Secure authentication)
 2. **Try to enable for all transactions** 
-3. **Try to enable for configured 3ds rules
+3. **Try to enable for configured 3ds rules**
 4. **Force for configured 3ds rules** 
 5. **Force for all transactions** 
 
