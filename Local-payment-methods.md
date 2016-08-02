@@ -1,9 +1,9 @@
-### Local payment easy management
+### Local payment methods
 
-Simply add a new local payment method based on the Fullservice `API` or `HOSTED` method.  
+Simply add a new local payment method based on the Fullservice `API` or `HOSTED` mode.  
 To do so, please follow the steps below.
 
-#### HOSTED METHOD
+#### HOSTED MODE
 
 ##### Class method
 
@@ -52,15 +52,15 @@ class Sisal extends HostedMethod{
 }
 ```
 
-##### Method configuration 
+##### Payment method configuration 
 
 In Magento 2, you can import the content of a configuration file to another file.
-To do so, `include` XML tag in the configuration file.  
+To do so, `include` XML tags in the configuration file.  
 A list of segmented configuration files is available in the [src/etc/adminhtml/system](src/etc/adminhtml/system) directory.
 
 
-Then create your payment method configuration file and save it in `src/etc/adminhtml/system`.  
-Don't forget to enter your method code in the `id` attribute of `groups` tag and to change the `label` tag.
+Then, create your payment method configuration file and save it in `src/etc/adminhtml/system`.  
+Don't forget to enter your payment method code in the `id` attribute of `groups` tag and to change the `label` tag.
 
 Example for the Sisal method with a minimum configuration:
 
@@ -71,9 +71,9 @@ Example for the Sisal method with a minimum configuration:
 				<label>HiPay Fullservice SISAL Hosted</label>
 				<comment></comment>
 				<!-- 
-					Include tag import configuration from another file.
-					base_top.xml contain configuration fields will be appear on top
-					like enabled, title, order statues etc ...
+					Includes tag import configuration from another file.
+					base_top.xml containing configuration fields will appear at the top
+					like enabled, title, order statuses...
 				-->
 				<include path="HiPay_FullserviceMagento::system/method/base_top.xml"/>
                 
@@ -91,9 +91,9 @@ Example for the Sisal method with a minimum configuration:
                     <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
                 </field>
                 <!-- 
-					Include tag import configuration from another file.
-					base_bottom.xml contain configuration fields will be appear on bottom
-					like test mode, debug, sort order etc ..
+					Includes tag import configuration from another file.
+					base_bottom.xml containing configuration fields will appear at the bottom
+					like test mode, debug, sort order...
 				-->
                 <include path="HiPay_FullserviceMagento::system/method/base_bottom.xml"/>
                 
@@ -112,7 +112,7 @@ Make sure to include this configuration file in the payment section of [system.x
 </section>
 ``` 
 
-For global declaration of your payment method, you should add a node to [payment.xml](src/etc/payment.xml):
+For a global declaration of your payment method, you should add a node to [payment.xml](src/etc/payment.xml):
 
 ```xml
 <payment xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -132,7 +132,7 @@ For global declaration of your payment method, you should add a node to [payment
 </payment>
 ```
 
-Finally, enter the method default configuration node in [config.xml](src/etc/config.xml):
+Finally, enter the payment method default configuration node in [config.xml](src/etc/config.xml):
 
 
 ```xml
@@ -144,10 +144,10 @@ Finally, enter the method default configuration node in [config.xml](src/etc/con
     <payment_action>Sale</payment_action>
     <order_status>pending</order_status>
     <iframe_mode>1</iframe_mode>
-    <payment_products>sisal</payment_products> <!-- Enter payment code value see payment products collection in SDK PHP -->
+    <payment_products>sisal</payment_products> <!-- Enter payment code value, see payment products collection in PHP SDK. -->
     <payment_products_categories>realtime-banking</payment_products_categories>
     <display_selector>0</display_selector>
-    <authentication_indicator>0</authentication_indicator> <!-- Enable/Disable 3D secure -->
+    <authentication_indicator>0</authentication_indicator> <!-- Enable/Disable 3-D Secure -->
     <template>basic-js</template>
     <css></css>
     <allowspecific>0</allowspecific>
@@ -158,21 +158,21 @@ Finally, enter the method default configuration node in [config.xml](src/etc/con
 </hipay_sisal>
 ```
 
-You need to report the method model created previously in `model` tag.  
-The Payment method class is used to add the map specific payment method request attributes.  
+You need to put the method model created previously in `model` tag.  
+The Payment method class is used to map these specific payment method request attributes.  
 
 The `payment_products` tag is used to display payment methods in the payment form.  
-In our *Sisal* example, we limit to `sisal` product code.  
+In our *Sisal* example, we restrict to `sisal` product code.  
 `display_selector` is also disabled with a zero value.  
 
-If the local method needs custom configurations, you can report it here.  
+If the local method needs custom configurations, you can put them here.  
 For example, Sisal does not allow a transaction over 1,000 euros.  
 Therefore, we have entered custom data in the `max_order_total` and `allowed_currencies` tags.
 
 ##### Add a JavaScript client template
 
 Magento 2 provides you with a JavaScript templating engine based on knockout.js.
-To display a local payment method for this type of templates, you need to declare your payment method in the Render List in [hipay-methods.js](src/view/frontend/web/js/view/payment/hipay-methods.js).
+To display a local payment method for this type of templates, you need to declare your payment method in the Renderer List in [hipay-methods.js](src/view/frontend/web/js/view/payment/hipay-methods.js).
 
 ```javascript
 define(
@@ -223,7 +223,7 @@ define(
                 redirectAfterPlaceOrder: false
             },
 	        getCode: function() {
-	            return 'hipay_sisal'; /:Declare your method code
+	            return 'hipay_sisal'; /:Declare your payment method code
 	        },
             isActive: function() {
                 return true;
@@ -235,7 +235,7 @@ define(
 
 If you want to create a custom template, put its name in default value template and create your file in `src/view/frontend/web/template/payment/`.
 
-Finally, enter a node in [checkout_index_index.xml](src/view/frontend/layout/checkout_index_index.xml) to merge your method render.
+Finally, enter a node in [checkout_index_index.xml](src/view/frontend/layout/checkout_index_index.xml) to merge your method renders.
 
 ```xml
 ...
@@ -250,7 +250,7 @@ Finally, enter a node in [checkout_index_index.xml](src/view/frontend/layout/che
            <item name="hipay_cc" xsi:type="array">
                 <item name="isBillingAddressRequired" xsi:type="boolean">true</item>
             </item>
-            <!-- Local method -->
+            <!-- Local payment method -->
             <item name="hipay_sisal" xsi:type="array">
                 <item name="isBillingAddressRequired" xsi:type="boolean">true</item>
             </item>
@@ -261,16 +261,16 @@ Finally, enter a node in [checkout_index_index.xml](src/view/frontend/layout/che
 ```
 
 
-#### API METHOD
+#### API MODE
 
-The API METHOD is used to **request a new order** to the HiPay Fullservice API.
-As with CcMethod, you can provide form field on the checkout.
+The API MODE is used to **request a new order** to the HiPay Fullservice API.
+As with the CcMethod, you can provide form field on the checkout.
 
 Examples are based on the Qiwi Wallet payment method.
 
 ##### Method class
 
-Follow the same steps than for the HOSTED METHOD, but directly override [FullserviceMethod.php](src/Model/FullserviceMethod.php).
+Follow the same steps than for the HOSTED MODE, but directly override [FullserviceMethod.php](src/Model/FullserviceMethod.php).
 
 Please see the example below with *Qiwi Wallet* in `API` mode:  
 
@@ -303,7 +303,7 @@ class QiwiWallet extends FullserviceMethod{
 	protected $_canRefundInvoicePartial = false;
 	
 	/**
-	 * @var string[] keys to import in payment additionnal informations
+	 * @var string[] keys to import in payment additional information
 	 */
 	protected $_additionalInformationKeys = ['qiwiuser'];
 	
@@ -314,9 +314,9 @@ class QiwiWallet extends FullserviceMethod{
 
 The import point here is `$_additionalInformationKeys` property. All contained keys are automatically assigned to payment additional information.  
 
-#####  Method configuration 
+#####  Payment method configuration 
 
-Follow the same steps than for the HOSTED METHOD. Just remove unused tags in system.xml (qiwi-wallet.xml here) and config.xml.
+Follow the same steps than for the HOSTED MODE. Just remove unused tags in system.xml (qiwi-wallet.xml here) and config.xml.
 
 Set `model` and `payment_method` values in config.xml.
 
@@ -328,9 +328,9 @@ Set `model` and `payment_method` values in config.xml.
     <title>Qiwi wallet</title>
     <payment_action>Sale</payment_action>
     <order_status>pending</order_status>
-    <payment_products>qiwi-wallet</payment_products> <!-- Enter payment code value see payment products collection in SDK PHP -->
+    <payment_products>qiwi-wallet</payment_products> <!-- Enter the payment code value, see payment products collection in PHP SDK -->
     <payment_products_categories>ewallet</payment_products_categories>
-    <authentication_indicator>0</authentication_indicator> <!-- Enable/Disable 3D secure -->
+    <authentication_indicator>0</authentication_indicator> <!-- Enable/Disable 3-D Secure -->
     <allowspecific>0</allowspecific>
     <allowed_currencies>RUB</allowed_currencies> <!-- Custom local configuration -->
     <debug>0</debug>
@@ -347,9 +347,9 @@ Change `id` in qiwi-wallet.xml. In this case, we do not need custom fields:
 				<label>HiPay Fullservice Qiwi Wallet API</label>
 				<comment></comment>
 				<!-- 
-					Include tag import configuration from another file.
-					base_top.xml contain configuration fields will be appear on top
-					like enabled, title, order statues etc ...
+					Includes tag import configuration from another file.
+					base_top.xml containing configuration fields will appear at the top
+					like enabled, title, order statuses...
 				-->
 				<include path="HiPay_FullserviceMagento::system/method/base_top.xml"/>
                 
@@ -357,9 +357,9 @@ Change `id` in qiwi-wallet.xml. In this case, we do not need custom fields:
                 
                 
                 <!-- 
-					Include tag import configuration from another file.
-					base_bottom.xml contain configuration fields will be appear on bottom
-					like test mode, debug, sort order etc ..
+					Includes tag import configuration from another file.
+					base_bottom.xml containing configuration fields will appear at the bottom
+					like test mode, debug, sort order...
 				-->
                 <include path="HiPay_FullserviceMagento::system/method/base_bottom.xml"/>
                 
@@ -367,13 +367,13 @@ Change `id` in qiwi-wallet.xml. In this case, we do not need custom fields:
 </include>
 ```
 
-Don't forget to add your method in [payment.xml](src/etc/payment.xml) and include [qiwi-wallet.xml](src/etc/adminhtml/system/method/qiwi-wallet.xml) file in [system.xml](src/etc/adminhtml/system.xml).
+Don't forget to add your payment method in [payment.xml](src/etc/payment.xml) and include [qiwi-wallet.xml](src/etc/adminhtml/system/method/qiwi-wallet.xml) file in [system.xml](src/etc/adminhtml/system.xml).
 
 
 ##### Add JavaScript client template
 
-Overall, it is the same method as for the HOSTED METHOD, but you have to code for validation form and data to send in the renderer JavaScript file.  
-Then create your html template to add your form fields.   
+Overall, it is the same method as for the HOSTED MODE, but you have to implement the validation of the form and data sending in the renderer JavaScript file.  
+Then, create your html template to add your form fields.   
 
 
 [hipay-qiwiwallet.js](src/view/frontend/web/js/view/payment/method-renderer/hipay-qiwiwallet.js)  
@@ -500,4 +500,4 @@ Part of [hipay-qiwiwallet.html](src/view/frontend/web/template/payment/hipay-qiw
 ...
 ```
 
-Finally, enter a node in [checkout_index_index.xml](src/view/frontend/layout/checkout_index_index.xml) to merge your method render.
+Finally, enter a node in [checkout_index_index.xml](src/view/frontend/layout/checkout_index_index.xml) to merge your method renders.
