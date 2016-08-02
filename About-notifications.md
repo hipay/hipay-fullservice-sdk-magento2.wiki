@@ -11,7 +11,7 @@ For more information, please see the process in the [Notify](https://github.com/
 All HiPay Fullservice transaction statuses are processed, but not all of them interact with Magento order statuses.  
 This process only occurs when a notification is received.  
 
-When a status is processing, a Magento payment transaction is created.  
+When a status is in process, a Magento payment transaction is created.  
 Otherwise, we just add a new order history record with notification information.  
 
 #### HiPay Fullservice actions according to statuses:
