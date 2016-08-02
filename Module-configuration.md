@@ -82,4 +82,4 @@ They all have the same configuration:
 [[images/fraud_email_review.png]]
 
 # Next step
-When you're done with this part, go to the next section: [[Payment configuration]].
+When you're done with this part, go to the next section: [[Payment methods configuration]].
