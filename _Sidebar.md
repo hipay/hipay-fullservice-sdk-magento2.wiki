@@ -6,7 +6,7 @@
 - [[Platform configuration]]
 - [[Module installation]]
 - [[Module configuration]]
-- [[Payment configuration]]
+- [[Payment methods configuration]]
 - [[Manual capture and refund]]
 - [[Split payments]]
 
