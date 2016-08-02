@@ -1,6 +1,6 @@
 # Please note
 
-- Your HiPay Fullservice account must be configured before installing your Magento 2 module in the [HiPay Fullservice back office][hipay-fullservice-bo].
+- Your HiPay Fullservice account must be configured before installing your Magento 2 module.
 - To use this module, you will need valid HiPay Fullservice credentials: please contact HiPay to get them.
 
 # Acronyms and abbreviations
