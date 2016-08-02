@@ -264,7 +264,7 @@ Finally, enter a node in [checkout_index_index.xml](src/view/frontend/layout/che
 #### API MODE
 
 The API MODE is used to **request a new order** to the HiPay Fullservice API.
-As with the CcMethod, you can provide form field on the checkout.
+As with the CcMethod, you can provide form fields on the checkout.
 
 Examples are based on the Qiwi Wallet payment method.
 
