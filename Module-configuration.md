@@ -17,8 +17,8 @@ Then, you need to enter your credentials, provided by HiPay.
 
 ## Credentials
 
-#### HiPay Fullservice credentials configuration  
-The main API account is required to use the HiPay Fullservice module for Magento 2.
+#### HiPay Fullservice API credentials configuration  
+HiPay Fullservice API credentials are required to use the HiPay Fullservice module for Magento 2.
 
 |Field|Description|
 |-----|-----|
@@ -31,10 +31,9 @@ The main API account is required to use the HiPay Fullservice module for Magento
 
 [[images/credentials_conf.png]]
 
-#### HiPay Fullservice credentials Token JS configuration
+#### HiPay Fullservice credentials Direct Post configuration
 
-Generated in your HiPay Fullservice back office ("Integration" => "Security Settings" => "Api credentials" => "Credentials accessibility": Public).
-Required to use the HiPay Fullservice module for Magento 2.
+Generated in your HiPay Fullservice back office ("Integration" => "Security Settings" => "Api credentials" => "Credentials accessibility": Public), these newly created HiPay Fullservice API credentials are required to use the HiPay Fullservice module for Magento 2.
 
 |Field|Description|
 |-----|-----|
@@ -46,8 +45,8 @@ Required to use the HiPay Fullservice module for Magento 2.
 [[images/credentials_js.png]]
 
 #### HiPay Fullservice credentials MO/TO configuration  
-The MO/TO API account is optional.  
-It is required only if you need to pay an order created in your Magento Admin Panel.
+MO/TO API credentials are optional.  
+They are required only if you need to pay an order created in your Magento Admin Panel.
 
 |Field|Description|
 |-----|-----|
