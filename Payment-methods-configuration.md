@@ -78,7 +78,7 @@ API configuration specific field
 
 |Field|Description|
 |-----|----|
-|Display card owner|Display field form for card owner's full name|
+|Displays card owner|Display field form for card owner's full name|
 
 [[images/api_config.png]]
 
