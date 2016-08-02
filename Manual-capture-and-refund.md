@@ -3,7 +3,7 @@
 
 ## Capture
 
-To capture a transaction, in your Magento Admin Panel, select "_Sales_" -> "_Orders_" -> "_View_" to see the details of the order and choose to submit an "invoice".  
+To capture a transaction in your Magento Admin Panel, select "_Sales_" -> "_Orders_" -> "_View_" to see the details of the order and choose to submit an "invoice".  
 On the "_New Invoice_" page, select "_Capture online_" and save your invoice.  
 NOTE: If you select a custom item quantity, you can do a partial capture.
 
