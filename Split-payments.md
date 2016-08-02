@@ -59,7 +59,7 @@ Specific configuration:
 
 |Field|Description|
 |-----|----|
-|Split Payment Profile|Select active split payment profiles. They will be displayed during checkout and customers will be able to choose one of them.|
+|Split Payment Profile|Enables to select active split payment profiles, which will be displayed during checkout so that customers can choose one of them.|
 
 [[images/split_payment_config.png]]
 
