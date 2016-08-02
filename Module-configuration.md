@@ -1,62 +1,62 @@
 # Module configuration
 
-To start with HiPay Fullservice, the following configurations are required:
+Before using the HiPay Fullservice module for Magento 2, the following settings are required and must be configured:
 
-1. Credentials configuration
-2. Fraud e-mails configuration
+1. Credentials configuration,
+2. Fraud e-mails configuration.
 
-In the Magento Admin Panel, select:  
+In your Magento Admin Panel, select:  
 ```
-Stores => Configuration => Sales[HiPay Fullservice]
+Stores => Configuration => Sales [HiPay Fullservice]
 ```
 
-Here, you need to enter your credentials, provided by HiPay.
+Then, you need to enter your credentials, provided by HiPay.
 
 [[images/fullservice_configuration.png]]
 
 
 ## Credentials
 
-#### HiPay Fullservice credentials configuration.  
-It's the main API account. Required by HiPay Fullservice.
+#### HiPay Fullservice credentials configuration  
+The main API account is required to use the HiPay Fullservice module for Magento 2.
 
 |Field|Description|
 |-----|-----|
-|Api username (production account)|Retrieve it from the HiPay Fullservice back office (https://merchant.hipay-tpp.com) in Integration => Security Settings |
-|Api password (production account)|Retrieve it from the HiPay Fullservice back office (https://merchant.hipay-tpp.com) in Integration => Security Settings |
-|Secret passphrase (production account)|Enter the same value as in the HiPay Fullservice back office (https://merchant.hipay-tpp.com) in Integration => Security Settings |
-|Api username (test account)|Retrieve it from the HiPay Fullservice back office (https://merchant.hipay-tpp.com) in Integration => Security Settings |
-|Api password (test account)|Retrieve it from HiPay Fullservice back office (https://merchant.hipay-tpp.com) in Integration => Security Settings |
-|Secret passphrase (test account)|Enter the same value as in the HiPay Fullservice back office (https://merchant.hipay-tpp.com) in Integration => Security Settings |
+|Api username (production account)|Retrieve it from your HiPay Fullservice back office (https://merchant.hipay-tpp.com) in "Integration" => "Security Settings" |
+|Api password (production account)|Retrieve it from your HiPay Fullservice back office (https://merchant.hipay-tpp.com) in "Integration" => "Security Settings" |
+|Secret passphrase (production account)|Enter the same value as in your HiPay Fullservice back office (https://merchant.hipay-tpp.com) in "Integration" => "Security Settings" |
+|Api username (test account)|Retrieve it from your HiPay Fullservice back office (https://merchant.hipay-tpp.com) in "Integration" => "Security Settings" |
+|Api password (test account)|Retrieve it from your HiPay Fullservice back office (https://merchant.hipay-tpp.com) in "Integration" => "Security Settings" |
+|Secret passphrase (test account)|Enter the same value as in your HiPay Fullservice back office (https://merchant.hipay-tpp.com) in "Integration" => "Security Settings" |
 
 [[images/credentials_conf.png]]
 
-#### HiPay Fullservice credentials Token JS configuration.
+#### HiPay Fullservice credentials Token JS configuration
 
-Generated in your HiPay back office (Integration => Security Settings => Api credentials => Credentials accessibility: Public).
-Required HiPay Fullservice.
+Generated in your HiPay Fullservice back office ("Integration" => "Security Settings" => "Api credentials" => "Credentials accessibility": Public).
+Required to use the HiPay Fullservice module for Magento 2.
 
 |Field|Description|
 |-----|-----|
-|Api username (production account)|Retrieve it from the HiPay Fullservice back office (https://merchant.hipay-tpp.com) in Integration => Security Settings |
-|Api password (production account)|Retrieve it from the HiPay Fullservice back office (https://merchant.hipay-tpp.com) in Integration => Security Settings |
-|Api username (test account)|Retrieve it from the HiPay Fullservice back office (https://merchant.hipay-tpp.com) in Integration => Security Settings |
-|Api password (test account)|Retrieve it from the HiPay Fullservice back office (https://merchant.hipay-tpp.com) in Integration => Security Settings |
+|Api username (production account)|Retrieve it from your HiPay Fullservice back office (https://merchant.hipay-tpp.com) in "Integration" => "Security Settings" |
+|Api password (production account)|Retrieve it from your HiPay Fullservice back office (https://merchant.hipay-tpp.com) in "Integration" => "Security Settings" |
+|Api username (test account)|Retrieve it from your HiPay Fullservice back office (https://merchant.hipay-tpp.com) in "Integration" => "Security Settings" |
+|Api password (test account)|Retrieve it from your HiPay Fullservice back office (https://merchant.hipay-tpp.com) in "Integration" => "Security Settings" |
 
 [[images/credentials_js.png]]
 
-#### HiPay Fullservice credentials MO/TO configuration.  
+#### HiPay Fullservice credentials MO/TO configuration  
 The MO/TO API account is optional.  
-It is required only if you need to pay an order created in the Magento Admin Panel.
+It is required only if you need to pay an order created in your Magento Admin Panel.
 
 |Field|Description|
 |-----|-----|
-|Api username (production account)|Retrieve it from the HiPay Fullservice back office (https://merchant.hipay-tpp.com) in Integration => Security Settings |
-|Api password (production account)|Retrieve it from the HiPay Fullservice back office (https://merchant.hipay-tpp.com) in Integration => Security Settings |
-|Secret passphrase (production account)|Enter the same value as in the HiPay Fullservice back office (https://merchant.hipay-tpp.com) in Integration => Security Settings |
-|Api username (test account)|Retrieve it from the HiPay Fullservice back office (https://merchant.hipay-tpp.com) in Integration => Security Settings |
-|Api password (test account)|Retrieve it from the HiPay Fullservice back office (https://merchant.hipay-tpp.com) in Integration => Security Settings |
-|Secret passphrase (test account)|Enter the same value as in the HiPay Fullservice back office (https://merchant.hipay-tpp.com) in Integration => Security Settings |
+|Api username (production account)|Retrieve it from your HiPay Fullservice back office (https://merchant.hipay-tpp.com) in "Integration" => "Security Settings" |
+|Api password (production account)|Retrieve it from your HiPay Fullservice back office (https://merchant.hipay-tpp.com) in "Integration" => "Security Settings" |
+|Secret passphrase (production account)|Enter the same value as in your HiPay Fullservice back office (https://merchant.hipay-tpp.com) in "Integration" => "Security Settings" |
+|Api username (test account)|Retrieve it from your HiPay Fullservice back office (https://merchant.hipay-tpp.com) in "Integration" => "Security Settings" |
+|Api password (test account)|Retrieve it from your HiPay Fullservice back office (https://merchant.hipay-tpp.com) in "Integration" => "Security Settings" |
+|Secret passphrase (test account)|Enter the same value as in your HiPay Fullservice back office (https://merchant.hipay-tpp.com) in "Integration" => "Security Settings" |
 
 [[images/credentials_moto.png]]
 
