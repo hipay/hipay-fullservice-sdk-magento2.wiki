@@ -1,11 +1,11 @@
-# Capture and Refund
+# Manual capture and refund
 
 
 ## Capture
 
-To capture the transaction, go to "_Back Office -> Sales -> Orders -> view order_" to see the details of the order and choose to make an "invoice".  
-On invoice edit, select "Capture online" and save your invoice.  
-NOTE: if you select custom items quantity, you can capture partially.
+To capture a transaction, in your Magento Admin Panel, select "_Sales_" -> "_Orders_" -> "_View_" to see the details of the order and choose to submit an "invoice".  
+On the "_New Invoice_" page, select "_Capture online_" and save your invoice.  
+NOTE: If you select a custom item quantity, you can do a partial capture.
 
 [[images/capture_manual.png]]
 
@@ -16,9 +16,9 @@ NOTE: It only works for total captures (not partial)!
 
 ## Refund
 
-Some HiPay Fullservice payment methods allow for a refund. To do so, go to "_Back Office -> Sales -> Orders -> view order_" to see the details of the order, choose an invoice to refund and click on "_Credit memo_" button.  
-On Credit memo edit, select "Refund" and save your credit memo.  
-NOTE: If you select custom items quantity, you can do a partial refund.
+Some HiPay Fullservice payment methods allow for a refund. To do so, in your Magento Admin Panel, select "_Sales_" -> "_Orders_" -> "_View_" to see the details of the order, choose an invoice to refund and click on "_Credit Memos_".  
+On the "_Credit Memos_" page, select "_Refund_" and save your credit memo.  
+NOTE: If you select a custom item quantity, you can do a partial refund.
 
 [[images/refund_manual.png]]
 
