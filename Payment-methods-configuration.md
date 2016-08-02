@@ -1,27 +1,27 @@
 # Payment methods configuration
 
-In the Magento Admin Portal, select:  
+In your Magento Admin Portal, select:  
 ```
-Stores => Configuration => Sales [Payment Methods]
+"Stores" => "Configuration" => "Sales" [Payment Methods]
 ```
 
 You can then see all the HiPay Fullservice payment methods.
 
 [[images/all_methods.png]]
 
-Before describing the configuration fields for each method, you need to know the difference between *HOSTED* and *API* method types.
+Before describing the configuration fields for each payment method, please note the difference between the *HOSTED* and *API* modes.
 
 ## Definitions
 
-#### HOSTED type
+#### HOSTED mode
 
-A *HOSTED* payment method will redirect your customers to a hosted payment page with a credit card form or will display it in iFrame (according to configuration).  
-For this method type, PCI compliance is not required.
+A *HOSTED* payment method will redirect your customers to a hosted payment page with a payment form or will display it in iFrame (according to configuration).  
+For this type of payment method, PCI compliance is not required.
 
-#### API type
+#### API mode
 
-An *API* payment method will embed a credit card form directly on your website.  
-For this method type, your website needs to be PCI compliant.
+An *API* payment method will embed a payment form directly on your website.  
+For this type of payment method, your website needs to be PCI compliant.
 
 ## General configuration
 
@@ -30,51 +30,51 @@ All methods have basic configuration like native magento2 payment methods config
 |Field|Description|
 |-----|----|
 |Enabled|Enable/Disable payment method|
-|Title|Title display in front|
+|Title|As displayed during checkout|
 |Payment Action|Authorization or Sale. See more configuration details below.|
-|New Order Status|Order Status to set when order is created before payment. *Pending* by default.|
-|Order status when payment accepted|Order status to set to the order when transaction is successful. *Processing* by default|
-|Order status when payment refused|Order status to set to the order when transaction fails. *On Hold* by default|
-|Order status when payment cancelled|Order Status to set to the order when transaction is canceled by the user. *Canceled* by default|
-|Hipay status to validate order|By default, all orders are validated/invoiced during notifications when status *Capture* (118) is sent from the HiPay platform (~10 min. after capture is requested). You can change this pattern by selecting "Capture Requested". In this case, order is validated/invoiced directly upon *Capture Requested* (117) status |
+|New Order Status|Status to set to the order when the order is created before payment. *Pending* by default.|
+|Order status when payment accepted|Status to set to the order when the transaction is successful. *Processing* by default.|
+|Order status when payment refused|Status to set to the order when the transaction fails. *On Hold* by default|
+|Order status when payment cancelled|Status to set to the order when the transaction is canceled by the user. *Canceled* by default.|
+|HiPay status to validate order|By default, all orders are validated/invoiced during notifications when *Capture* status  (118) is sent from the HiPay platform (~10 min. after capture is requested). You can change this pattern by selecting "Capture Requested". In this case, the order is validated/invoiced directly upon *Capture Requested* (117) status.|
 |Cancel pending order|Cancel orders pending because the customer did not validate the payment. For more information, please refer to the [[Cron]] section of the Developer guide.|
 |Payment products|Allowed payment products. E.g.: Visa, MasterCard, Sisal...|
 |Use 3D Secure|Configure 3-D Secure. See more configuration details below.|
-|Rules 3D Secure|Set custom rules to activate or not 3-D Secure mode.|
+|Rules 3D Secure|Configure custom rules to activate or not 3-D Secure mode.|
 |Use Oneclick|Enable/Disable Oneclick mode. See more configuration details below.|
 |Rules Oneclick|Configure rules to activate or not Oneclick mode.|
 |Payment from Applicable Countries|Limit allowed countries.|
 |Payment from Specific Countries|Select allowed countries.|
-|Minimum Order Total| Minimum order total to activate payment method|
-|Maximum Order Total| Maximum order total to activate payment method|
-|Sort Order|Configure sort order with other payment methods in front|
+|Minimum Order Total| Minimum order total amount to activate payment method|
+|Maximum Order Total| Maximum order total amount to activate payment method|
+|Sort Order|Configure order of payment methods, as displayed during checkout.|
 |Debug|Enable/Disable debug mode (which logs queries).|
-|Environment|Stage or Production. In Stage mode, test API endpoint and your test credentials are used.|
+|Environment|Stage or Production. In Stage mode, the test API endpoint and your test credentials are used.|
 
 [[images/general_config_1.png]]
 
 [[images/general_config_2.png]]
 
-## HOSTED-type configuration
+## HOSTED-mode configuration
 
-Specific HOSTED configuration fields.
+HOSTED configuration specific fields
 
 |Field|Description|
 |-----|----|
 |Display card selector|Allows to display card selector on a hosted page.|
-|Custom CSS url|Hosted pages can be customized with a CSS URL. Important: HTTPS protocol is required|
-|Template type|Hosted page template type|
+|Custom CSS url|Hosted pages can be customized with a CSS URL. Important: HTTPS protocol is required.|
+|Template type|Hosted-mode page template|
 |Display hosted page in iFrame|By default, a hosted payment method redirects your customers to a hosted payment page, but in iFrame mode, this hosted page is displayed in an iFrame directly on your website.|
 |iFrame Width|Width of the iFrame (if iFrame mode is enabled)|
-|iFrame Height|Height of the iFrame (if iFrame mode is enabled).|
+|iFrame Height|Height of the iFrame (if iFrame mode is enabled)|
 |iFrame Style|*Style* attribute's value of the iFrame (if iFrame mode is enabled)|
 |Wrapper iFrame Style|*Style* attribute's value of the iFrame wrapper (if iFrame mode is enabled)|
 
 [[images/hosted_config.png]]
 
-## API-type configuration
+## API-mode configuration
 
-Specific API configuration fields.
+API configuration specific field
 
 |Field|Description|
 |-----|----|
@@ -89,10 +89,11 @@ Specific API configuration fields.
 
 You can choose between 5 options:  
 
-1. **Disabled**: To bypass 3-D Secure authentication.
-2. **Try to enable for all transactions**: 3-D Secure authentication if available.
-3. **Force for configured 3ds rules**: 3-D Secure authentication mandatory if rule is valid.
-4. **Force for all transactions**: 3-D Secure authentication mandatory.
+1. **Disabled** (to bypass 3-D Secure authentication)
+2. **Try to enable for all transactions** 
+3. **Try to enable for configured 3ds rules
+4. **Force for configured 3ds rules** 
+5. **Force for all transactions** 
 
 [[images/3dsecure_options.png]]
 
@@ -106,7 +107,7 @@ When making a purchase with the "Sales" mode, the capture is automatically reque
 
 If the payment fails, the customer is redirected to an error page and the status is defined as "_CANCELED_".
 
-If successful, the customer is redirected to the success page and the status is defined as "_CAPTURE REQUESTED_".
+If the payment is successful, the customer is redirected to the success page and the status is defined as "_CAPTURE REQUESTED_".
 
 ## "Authorization" mode
 
@@ -118,7 +119,7 @@ If the authorization fails, the customer is redirected to an error page and the 
 
 If the authorization is successful, the customer is redirected to the success page and the status is defined as "_AUTHORIZED_".
 
-To capture the transaction, see [[Manual capture and refund]].
+To capture the transaction, please see [[Manual capture and refund]].
 
 ## Oneclick (only available for credit card payment methods)
 
@@ -134,4 +135,4 @@ Customers can delete them from their account.
 
 # Next step
 When you're done with the installation/configuration part, you can start using the module.  
-Learn more: [[Manual capture and refund]], [[Split Payment]]
+Learn more: [[Manual capture and refund]], [[Split Payments]]
