@@ -159,7 +159,7 @@ Finally, enter the payment method default configuration node in [config.xml](src
 ```
 
 You need to put the method model created previously in `model` tag.  
-The Payment method class is used to map these specific payment method request attributes.  
+The payment method class is used to map these specific payment method request attributes.  
 
 The `payment_products` tag is used to display payment methods in the payment form.  
 In our *Sisal* example, we restrict to `sisal` product code.  
