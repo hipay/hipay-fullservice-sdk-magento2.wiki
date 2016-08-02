@@ -30,7 +30,7 @@ Otherwise, we just add a new order history record with notification information.
 - Order Transaction is *pending*
 - Order Transaction is not closed
 - Order status changes to `Pending Review`
-- Invoice isn't created
+- Invoice is not created
 
 ##### AUTHORIZATION REQUESTED (142)
 - Order Transaction is not created
