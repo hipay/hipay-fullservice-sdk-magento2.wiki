@@ -62,22 +62,22 @@ It is required only if you need to pay an order created in your Magento Admin Pa
 
 ## Email templates
 
-HiPay Fraud detection can be used to send emails to final customers.
+Based on the screening results of HiPay's Fraud Protection Service, emails can be sent to final customers.
 There are 3 email templates:  
 
-*  **Review**: This email is sent to the customer if the payment is in fraud state.
-*  **Accept**: This email is sent to the customer if the payment is approved by the merchant.
-*  **Fraud**: This email is sent to the customer if the payment is denied by the merchant.
+*  **Fraudulent**: This email is sent to the customer if the payment is fraudulent.
+*  **Accepted**: This email is sent to the customer if the payment is approved by the merchant.
+*  **Denied**: This email is sent to the customer if the payment is denied by the merchant.
 
 They all have the same configuration:
 
 |Field|Description|
 |-----|-----|
 |Enabled|Enable/Disable sending|
-|Payment Email Sender|Set the sender email|
-|Payment Template|Set the email template. You can **customize it** in your Magento 2 Admin Panel. To do so, go to *Marketing => Communications[Email Templates]*, click on *Add New Template*, then load the HiPay email template you want and modify it. |
-|Send Payment Email Copy To|Add emails in copy|
-|Send Payment Email Copy Method|Select email copy method|
+|Payment Fraud Email Sender|Set the email sender|
+|Payment Fraud Template|Set the email template. You can **customize it** in your Magento 2 Admin Panel. To do so, go to *"Marketing" => "Communications" [Email Templates]*. Click on *"Add New Template"*, then load the HiPay email template you want and modify it.|
+|Send Payment Fraud Email Copy To|Email addresses you want to add in copy|
+|Send Payment Fraud Email Copy Method|Select email copy method (Cc or Bcc)|
 
 [[images/fraud_email_review.png]]
 
