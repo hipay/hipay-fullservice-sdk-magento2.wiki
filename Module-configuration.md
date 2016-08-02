@@ -17,7 +17,7 @@ Then, you need to enter your credentials, provided by HiPay.
 
 ## Credentials
 
-#### HiPay Fullservice API credentials configuration  
+#### HiPay Fullservice credentials configuration  
 HiPay Fullservice API credentials are required to use the HiPay Fullservice module for Magento 2.
 
 |Field|Description|
