@@ -12,7 +12,3 @@ You can run them with the following command lines.
 2. Run `cd dev/tests/functional/`
 3. Run `php utils/generate.php`
 4. Run `phpunit -c ../../../vendor/hipay/hipay-fullservice-sdk-magento2/tests/unit/phpunit.xml.dist`
-
-## Functional tests
-
-In progress...

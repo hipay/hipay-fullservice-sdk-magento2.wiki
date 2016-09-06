@@ -17,4 +17,3 @@
 - [[Cron configuration and task information]]
 - [[Local payment methods]]
 - [[Test suites]]
-- [[Miscellaneous]]

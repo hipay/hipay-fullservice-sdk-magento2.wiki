@@ -29,4 +29,3 @@ This document describes the requirements, general workflow and installation proc
 2. [[Cron configuration and task information]]
 3. [[Local payment methods]]
 5. [[Test suites]]
-6. [[Miscellaneous]]
