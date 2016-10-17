@@ -1,7 +1,0 @@
-- [[Home]]
-- [[Disclaimer]]
-- [[Prerequisites and recommendations]]
-- [[Platform configuration]]
-- [[Module installation]]
-- [[Module configuration]]
-- [[Payment configuration]]
